@@ -36,4 +36,10 @@
           <changefreq>monthly</changefreq>
           <priority>0.7</priority>
     </url>
+    <url>
+          <loc>https://richardghneim.github.io/articles/sa-fungerar-kommersiell-fastighetsforvaltning-i-stockholm-en-praktisk-guide-for.html</loc>
+          <lastmod>2026-12-22</lastmod>
+          <changefreq>monthly</changefreq>
+          <priority>0.7</priority>
+    </url>
 </urlset>
